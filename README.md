@@ -74,7 +74,7 @@ Licensed pharmacist before moving into tech, with daily customer-facing work.
 
 ## Education and certifications
 
-- **Salesforce Certified Agentforce Specialist** (2025)
+- **Salesforce Agentforce Specialist** (2025)
 - **OSF Academy:** Salesforce Commerce Cloud React / PWA Kit training (2023)
 - **A.A.S. in Computer Programming**, Chattahoochee Technical College, GA, USA (2021): GPA 3.89, President's List
 - **English as a Second Language**, Emory University, Atlanta, GA (2018–2019)

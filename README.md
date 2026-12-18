@@ -12,7 +12,7 @@ I started my career as a pharmacist, moved to the U.S., earned a degree in Compu
 
 ---
 
-## What I'm working on
+## Experience
 
 **E-Commerce Consultant & Developer · Independent · Oct 2026 – Present**
 
@@ -25,10 +25,6 @@ I redesigned and customized the Nuvemshop storefronts of two Brazilian beauty re
 - **Client and project management:** defined scope, pricing and a 30-day timeline, presented design options, and made revisions based on client feedback.
 
 Tools: Nuvemshop, CSS, Canva, Figma, AI-assisted design and development tools
-
----
-
-## Experience
 
 ### Front-End Developer · OSF Digital · Remote · Nov 2023 – Jul 2025
 I worked on Salesforce Commerce Cloud (SFRA) storefronts for **David Yurman**, **Cacau Show** and **MIT Professional Education**, in Agile teams of 15–40 people across several countries.
